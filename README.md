@@ -54,3 +54,39 @@ call train(number of cycles, the batch size, learning rate);
 
 for example:
 call train(20,100,0.01);
+
+
+# SQL Neural Network
+
+A lightweight, pure SQL implementation of a neural network built from scratch. This project demonstrates how complex machine learning algorithms and mathematical computations can be executed directly within a relational database management system (RDBMS) without relying on external programming languages like Python or R.
+
+## 🚀 Overview
+
+While databases are traditionally used strictly for data storage and CRUD operations, this repository proves that SQL is powerful enough to handle the matrix multiplications and backpropagation required for training neural networks. 
+
+By utilizing stored procedures, views, and optimized query logic, this project bridges the gap between relational databases and artificial intelligence.
+
+## 🧠 Key Features
+
+- **Pure SQL Architecture:** No external AI libraries, Python scripts, or data pipelines. Everything runs directly inside the database engine.
+- **Matrix Operations in SQL:** Implementation of forward propagation and backpropagation using set-based SQL queries.
+- **Activation Functions:** Built-in SQL functions for activation layers (e.g., Sigmoid, ReLU).
+- **Dataset Agnostic:** Designed to be easily adaptable for various classification or regression tasks directly on your existing database tables.
+
+## 🛠️ Tech Stack & Prerequisites
+
+- **Database Engine:** T-SQL / PL-SQL / MySQL/MariaDB (Adaptable to most major SQL dialects)
+- **Concepts Used:** Stored Procedures, Dynamic SQL, Recursive CTEs, Database Index Tuning for performance.
+
+## 📈 Use Cases
+
+- **In-Database Analytics:** Training and scoring models exactly where the data lives, eliminating ETL overhead.
+- **Legacy System Integration:** Bringing AI capabilities to traditional enterprise environments (such as banking or ERP systems) without altering the core infrastructure.
+- **Educational Value:** A deep-dive exploration into the mathematical mechanics of neural networks from a database administrator/developer perspective.
+
+## 🧑‍💻 Author
+
+**László Szél**  
+Software Developer specializing in Delphi, SQL, and critical enterprise/banking systems.
+- LinkedIn: [https://linkedin.com](https://linkedin.com)
+
