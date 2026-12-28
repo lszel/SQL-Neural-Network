@@ -1,6 +1,10 @@
 # Handwritten Digit Recognition implemented in pure SQL
 ![Header Image](https://github.com/lszel/SQL-Neural-Network/blob/main/img/header.jpg)
 
+![100% SQL orange](https://img.shields.io/badge/100%25-SQL-orange)
+![Dataset MNIST 4169E1](https://img.shields.io/badge/Dataset-MNIST-4169E1)
+![AI Neural Network 8A2BE2](https://img.shields.io/badge/AI-Neural%20Network-8A2BE2)
+
 
 Author: László Szél
 
